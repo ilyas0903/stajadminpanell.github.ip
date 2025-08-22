@@ -1,0 +1,30 @@
+### GET
+GET http://localhost/myproject/proje/api/kullanicilar.php
+
+###
+
+### POST
+POST http://localhost/myproject/proje/api/kullanicilar.php
+Content-Type: application/json
+
+{
+  "ad": "Ali",
+  "soyad": "Yılmaz"
+}
+
+###
+
+### PUT
+PUT http://localhost/myproject/proje/api/kullanicilar.php?id=21
+Content-Type: application/json
+
+{
+  "ad": "Ali",
+  "soyad": "Güncellendi"
+}
+
+###
+
+### DELETE
+DELETE http://localhost/myproject/proje/api/kullanicilar.php?id=21
+
